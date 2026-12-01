@@ -1,4 +1,4 @@
-#include "Matrixop.h"
+#include "matrixop.h"
 
 void MatrixAddition(float* matrixA, float* matrixB, float* result){
 int i = 0;
